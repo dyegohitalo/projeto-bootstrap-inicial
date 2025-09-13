@@ -1,0 +1,72 @@
+/* Define a altura mínima do corpo da página para ocupar a tela inteira */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Garante que o conteúdo principal ocupe o espaço restante */
+main {
+    flex: 1;
+}
+
+/* Define a largura máxima e centraliza a área de conteúdo */
+.content-area {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem 0 0;
+    text-align: justify;
+}
+
+.h1 {
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif padding: 2rem 0;
+}
+
+/* Estiliza a área da logo */
+.logo-area {
+    text-align: center;
+    padding: 2rem 0;
+    float: left;
+    background-color: #0693f8;
+}
+
+/* Define o tamanho da imagem da logo */
+.logo-area img {
+    /* max-width: 200px; */
+    width: 200px;
+    height: 200px;
+    height: auto;
+}
+
+/* Estiliza o menu vertical de redes sociais */
+.social-menu {
+    position: fixed;
+    top: 60%;
+    left: 0;
+    transform: translateY(-50%);
+    background-color: #f8f9fa;
+    padding: 1rem;
+    border-radius: 0 10px 10px 0;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Estiliza os ícones de redes sociais */
+.social-menu a {
+    display: block;
+    margin: 0.5rem 0;
+    color: #333;
+    font-size: 1.5rem;
+}
+
+/* Define o estilo do rodapé */
+footer {
+    background-color: #0693f8;
+    padding: 1rem 0 0;
+    text-align: center;
+    justify-content: center;
+    /* centraliza horizontalmente */
+    align-items: center;
+    /* centraliza verticalmente */
+    font-weight: bold;
+}
